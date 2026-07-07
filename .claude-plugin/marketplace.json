@@ -1,0 +1,10 @@
+{
+  "name": "dn-marketplace",
+  "owner": {
+    "name": "rutuj",
+    "email": "fableapiclaude@gmail.com"
+  },
+  "description": "Personal local marketplace for managing Claude Code plugins",
+  "version": "0.1.0",
+  "plugins": []
+}
